@@ -1,5 +1,11 @@
 # @tabler/docs
 
+## 1.8.6
+
+### Patch Changes
+
+- b3acbe4: Fixed `OtpInput` filling a wrong code when a pasted SMS holds other digits or letters.
+
 ## 1.8.5
 
 ### Patch Changes

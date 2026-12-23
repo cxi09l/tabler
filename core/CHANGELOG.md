@@ -1,5 +1,15 @@
 # @tabler/core
 
+## 1.8.6
+
+### Patch Changes
+
+- 0daf760: Fixed `NavOverflow` so Enter and Space open a dropdown that moved into the overflow menu.
+- 88966c9: Fixed `NumberInput` adding one extra step when a touch hold on a step button is released.
+- b3acbe4: Fixed `OtpInput` filling a wrong code when a pasted SMS holds other digits or letters.
+- 4dc291f: Fixed `Offcanvas` closing on a mouse click that follows a touch scroll of its content.
+- 897d0da: Fixed dark card titles and headings inside an element with a `.text-*-fg` class, for example a `.card.bg-primary.text-primary-fg`.
+
 ## 1.8.5
 
 ### Patch Changes

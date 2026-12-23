@@ -1,5 +1,9 @@
 # @tabler/preview
 
+## 1.8.6
+
+No changes in this release.
+
 ## 1.8.5
 
 No changes in this release.
